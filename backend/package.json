@@ -1,0 +1,33 @@
+{
+  "name": "shopforge-backend",
+  "version": "2.0.0",
+  "description": "ShopForge API (Node.js + Express + MongoDB)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "fetch-catalog": "node scripts/fetchCatalog.js",
+    "seed": "node seed.js",
+    "setup-data": "node scripts/fetchCatalog.js && node seed.js",
+    "test": "node --test test/*.test.js",
+    "smoke": "node scripts/smoke.js",
+    "test:integration": "node --test test/integration.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.0",
+    "nodemailer": "^10.6.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
